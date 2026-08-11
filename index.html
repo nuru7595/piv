@@ -1,0 +1,419 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>বাংলা ব্যাকরণ: সর্বনাম, অব্যয় ও ক্রিয়াপদ</title>
+    <style>
+        :root {
+            --primary-color: #0f172a;
+            --accent-color: #2563eb;
+            --bg-color: #f8fafc;
+            --card-bg: #ffffff;
+            --text-main: #334155;
+            --text-heading: #1e293b;
+            --border-color: #e2e8f0;
+            --example-bg: #f1f5f9;
+            --highlight: #d97706;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Hind Siliguri", sans-serif;
+        }
+
+        body {
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            line-height: 1.6;
+            padding: 12px;
+            display: flex;
+            justify-content: center;
+        }
+
+        .mobile-container {
+            width: 100%;
+            max-width: 500px;
+            background: var(--bg-color);
+            padding-bottom: 24px;
+        }
+
+        header {
+            background: linear-gradient(135deg, #1e293b, #0f172a);
+            color: #ffffff;
+            padding: 22px 16px;
+            border-radius: 16px;
+            text-align: center;
+            margin-bottom: 20px;
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+        }
+
+        header h1 {
+            font-size: 1.35rem;
+            font-weight: 700;
+            margin-bottom: 6px;
+            color: #f8fafc;
+        }
+
+        header p {
+            font-size: 0.85rem;
+            color: #94a3b8;
+        }
+
+        .card {
+            background: var(--card-bg);
+            border-radius: 16px;
+            padding: 18px;
+            margin-bottom: 18px;
+            border: 1px solid var(--border-color);
+            box-shadow: 0 1px 3px rgba(0,0,0,0.05);
+        }
+
+        .card-title {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            font-size: 1.15rem;
+            font-weight: 700;
+            color: var(--accent-color);
+            padding-bottom: 10px;
+            border-bottom: 2px solid #eff6ff;
+            margin-bottom: 14px;
+        }
+
+        .badge {
+            background: #eff6ff;
+            color: var(--accent-color);
+            font-size: 0.75rem;
+            padding: 3px 10px;
+            border-radius: 12px;
+            font-weight: 600;
+        }
+
+        .section-desc {
+            font-size: 0.9rem;
+            color: #475569;
+            margin-bottom: 14px;
+            background: #fafafa;
+            padding: 8px 12px;
+            border-left: 3px solid var(--accent-color);
+            border-radius: 4px;
+        }
+
+        .sub-heading {
+            font-size: 1rem;
+            font-weight: 700;
+            color: var(--text-heading);
+            margin: 16px 0 8px 0;
+            padding-bottom: 4px;
+            border-bottom: 1px dashed var(--border-color);
+        }
+
+        .item {
+            margin-bottom: 12px;
+        }
+
+        .item-title {
+            font-size: 0.92rem;
+            font-weight: 700;
+            color: var(--text-heading);
+        }
+
+        .item-desc {
+            font-size: 0.88rem;
+            color: #475569;
+        }
+
+        .example-box {
+            background-color: var(--example-bg);
+            padding: 8px 12px;
+            border-radius: 8px;
+            font-size: 0.85rem;
+            color: #334155;
+            margin-top: 5px;
+        }
+
+        .hl {
+            color: var(--highlight);
+            font-weight: 600;
+        }
+
+        footer {
+            text-align: center;
+            font-size: 0.8rem;
+            color: #94a3b8;
+            margin-top: 15px;
+        }
+    </style>
+</head>
+<body>
+
+<div class="mobile-container">
+    <header>
+        <h1>বাংলা ব্যাকরণ গাইড</h1>
+        <p>সর্বনাম, অব্যয় ও ক্রিয়াপদের বিস্তারিত প্রকারভেদ ও উদাহরণ</p>
+    </header>
+
+    <!-- ১. সর্বনাম পদ -->
+    <div class="card">
+        <div class="card-title">
+            <span>১. সর্বনাম পদ</span>
+            <span class="badge">Pronoun</span>
+        </div>
+        <div class="section-desc">
+            বিশেষ্যের (Name) পরিবর্তে যে পদ ব্যবহৃত হয়, তাকে সর্বনাম পদ বলে।
+        </div>
+
+        <div class="item">
+            <div class="item-title">১. ব্যক্তিবাচক বা পুরুষবাচক:</div>
+            <div class="item-desc">ব্যক্তির নামের পরিবর্তে বসে।</div>
+            <div class="example-box">
+                <strong>শব্দ:</strong> আমি, আমরা, তুমি, সে, তারা, তিনি।<br>
+                <strong>বাক্য:</strong> <span class="hl">সে</span> প্রতিদিন নিয়ম করে পড়তে বসে।
+            </div>
+        </div>
+
+        <div class="item">
+            <div class="item-title">২. আত্মবাচক:</div>
+            <div class="item-desc">কর্তা নিজে কাজ করছে এমন ভাব বোঝায়।</div>
+            <div class="example-box">
+                <strong>শব্দ:</strong> নিজে, খোদ, স্বয়ং, আপনি।<br>
+                <strong>বাক্য:</strong> আমি <span class="hl">স্বয়ং</span> গিয়ে কাজটি তদারকি করব।
+            </div>
+        </div>
+
+        <div class="item">
+            <div class="item-title">৩. সামীপ্যবাচক:</div>
+            <div class="item-desc">কাছের কোনো ব্যক্তি বা বস্তুকে নির্দেশ করে।</div>
+            <div class="example-box">
+                <strong>শব্দ:</strong> এ, এরা, ইনি, এই।<br>
+                <strong>বাক্য:</strong> <span class="hl">ইনি</span> আমার শিক্ষক, উনাকে শ্রদ্ধা করি।
+            </div>
+        </div>
+
+        <div class="item">
+            <div class="item-title">৪. দূরত্ববাচক:</div>
+            <div class="item-desc">দূরের ব্যক্তি বা বস্তুকে নির্দেশ করতে ব্যবহৃত হয়।</div>
+            <div class="example-box">
+                <strong>শব্দ:</strong> ও, ওরা, ওই, ওইসব।<br>
+                <strong>বাক্য:</strong> <span class="hl">ওরা</span> মাঠে ফুটবল খেলছে।
+            </div>
+        </div>
+
+        <div class="item">
+            <div class="item-title">৫. সাকল্যবাচক:</div>
+            <div class="item-desc">ব্যক্তি বা বস্তুর পুরো সমষ্টি বোঝাতে ব্যবহৃত হয়।</div>
+            <div class="example-box">
+                <strong>শব্দ:</strong> সব, সকল, সমুদয়, সবাই।<br>
+                <strong>বাক্য:</strong> <span class="hl">সবাই</span> মিলে একসাথে সভায় উপস্থিত হলাম।
+            </div>
+        </div>
+
+        <div class="item">
+            <div class="item-title">৬. প্রশ্নবাচক:</div>
+            <div class="item-desc">কোনো প্রশ্ন বা জিজ্ঞাসা তৈরিতে বসে।</div>
+            <div class="example-box">
+                <strong>শব্দ:</strong> কে, কার, কী, কোনটি, কারে।<br>
+                <strong>বাক্য:</strong> দরজায় <span class="hl">কে</span> নক করছে?
+            </div>
+        </div>
+
+        <div class="item">
+            <div class="item-title">৭. অনির্দিষ্টতা জ্ঞাপক:</div>
+            <div class="item-desc">অনির্দিষ্ট কোনো কিছু বোঝাতে।</div>
+            <div class="example-box">
+                <strong>শব্দ:</strong> কেউ, কোনো, কিছু, কেবা।<br>
+                <strong>বাক্য:</strong> হাটে <span class="hl">কেউ</span> এসে খবরটা জানিয়ে দিয়ে গেল।
+            </div>
+        </div>
+
+        <div class="item">
+            <div class="item-title">৮. ব্যতিহারিক বা পারস্পরিক:</div>
+            <div class="item-desc">দুপক্ষের পারস্পরিক সম্পর্ক বোঝাতে।</div>
+            <div class="example-box">
+                <strong>শব্দ:</strong> পরস্পর, আপনা-আপনি।<br>
+                <strong>বাক্য:</strong> তারা <span class="hl">পরস্পর</span> আলোচনা করে সিদ্ধান্ত নিল।
+            </div>
+        </div>
+
+        <div class="item">
+            <div class="item-title">৯. সংযোগবাচক বা সাপেক্ষ:</div>
+            <div class="item-desc">দুটি বাক্যাংশের সংযোগ ঘটায়।</div>
+            <div class="example-box">
+                <strong>শব্দ:</strong> যে-সে, যিনি-তিনি, যা-তা।<br>
+                <strong>বাক্য:</strong> <span class="hl">যিনি</span> পরিশ্রম করেন, <span class="hl">তিনি</span> সাফল্য পান।
+            </div>
+        </div>
+
+        <div class="item">
+            <div class="item-title">১০. অন্যাদিসূচক:</div>
+            <div class="item-desc">অন্য কাউকে বা ভিন্ন কিছুকে বোঝায়।</div>
+            <div class="example-box">
+                <strong>শব্দ:</strong> অন্য, অপর, পর।<br>
+                <strong>বাক্য:</strong> <span class="hl">অন্যের</span> কথায় কান দেওয়া ঠিক নয়।
+            </div>
+        </div>
+    </div>
+
+    <!-- ২. অব্যয় পদ -->
+    <div class="card">
+        <div class="card-title">
+            <span>২. অব্যয় পদ</span>
+            <span class="badge">Invariable</span>
+        </div>
+        <div class="section-desc">
+            যে পদের রূপ লিঙ্গ, বচন, পুরুষ বা কারক ভেদে পরিবর্তন হয় না, তাকে অব্যয় বলে।
+        </div>
+
+        <div class="sub-heading">১. সমুচ্চয়ী অব্যয়</div>
+        
+        <div class="item">
+            <div class="item-title">• সংযোজক অব্যয়:</div>
+            <div class="example-box">
+                <strong>শব্দ:</strong> এবং, ও, আর।<br>
+                <strong>বাক্য:</strong> রহিম <span class="hl">ও</span> করিম দুজনে স্কুলে গেল।
+            </div>
+        </div>
+
+        <div class="item">
+            <div class="item-title">• বিয়োজক অব্যয়:</div>
+            <div class="example-box">
+                <strong>শব্দ:</strong> বা, অথবা, কিংবা, না হয়।<br>
+                <strong>বাক্য:</strong> তুমি <span class="hl">বা</span> তোমার ভাই আসবে।
+            </div>
+        </div>
+
+        <div class="item">
+            <div class="item-title">• সংকোচক অব্যয়:</div>
+            <div class="example-box">
+                <strong>শব্দ:</strong> কিন্তু, অথচ, বরং।<br>
+                <strong>বাক্য:</strong> সে ধনী, <span class="hl">কিন্তু</span> সে কৃপণ।
+            </div>
+        </div>
+
+        <div class="sub-heading">২. অনন্বয়ী অব্যয়</div>
+        <div class="item">
+            <div class="item-desc">মনের তীব্র আবেগ (আনন্দ, দুঃখ, বিস্ময়) প্রকাশ করে।</div>
+            <div class="example-box">
+                <strong>শব্দ:</strong> সাবাশ, ছি ছি, হায়, মরি মরি।<br>
+                <strong>বাক্য:</strong> <span class="hl">সাবাশ!</span> আমরা খেলায় প্রথম হয়েছি।
+            </div>
+        </div>
+
+        <div class="sub-heading">৩. অনুসর্গ বা পদান্বয়ী অব্যয়</div>
+        <div class="item">
+            <div class="item-desc">বিশেষ্য বা সর্বনামের পরে বসে বাক্যের সম্পর্ক ঘটায়।</div>
+            <div class="example-box">
+                <strong>শব্দ:</strong> দ্বারা, দিয়া, জন্য, হতে, থেকে, চেয়ে।<br>
+                <strong>বাক্য:</strong> তোমাকে <span class="hl">দিয়ে</span> এ কাজ সম্ভব হবে না।
+            </div>
+        </div>
+
+        <div class="sub-heading">৪. ধ্বন্যাত্মক বা অনুকার অব্যয়</div>
+        <div class="item">
+            <div class="item-desc">প্রাকৃতিক শব্দ বা কাল্পনিক অনুভূতি প্রকাশ করে।</div>
+            <div class="example-box">
+                <strong>শব্দ:</strong> সনসন, ঝমঝম, ঠনঠন, মড়মড়।<br>
+                <strong>বাক্য:</strong> বাইরে <span class="hl">ঝমঝম</span> করে বৃষ্টি পড়ছে।
+            </div>
+        </div>
+    </div>
+
+    <!-- ৩. ক্রিয়াপদ -->
+    <div class="card">
+        <div class="card-title">
+            <span>৩. ক্রিয়াপদ</span>
+            <span class="badge">Verb</span>
+        </div>
+        <div class="section-desc">
+            যে পদ দিয়ে কোনো কিছু করা, হওয়া, যাওয়া, খাওয়া বা সম্পন্ন করা বোঝায়।
+        </div>
+
+        <div class="sub-heading">ক. ভাব প্রকাশের দিক থেকে (২ প্রকার)</div>
+
+        <div class="item">
+            <div class="item-title">১. সমাপিকা ক্রিয়া:</div>
+            <div class="item-desc">যাতে বাক্যের অর্থ সম্পূর্ণ প্রকাশ পায়।</div>
+            <div class="example-box">
+                <strong>বাক্য:</strong> ছেলেরা মাঠে ফুটবল <span class="hl">খেলছে</span>।
+            </div>
+        </div>
+
+        <div class="item">
+            <div class="item-title">২. অসমাপিকা ক্রিয়া:</div>
+            <div class="item-desc">যাতে অর্থ অসম্পূর্ণ থাকে এবং বাক্যের আকাঙ্ক্ষা মেটে না।</div>
+            <div class="example-box">
+                <strong>বাক্য:</strong> আমরা হাত-মুখ <span class="hl">ধুয়ে</span>... (খেতে বসলাম)।
+            </div>
+        </div>
+
+        <div class="sub-heading">খ. কর্মপদের উপস্থিতি অনুযায়ী (৪ প্রকার)</div>
+
+        <div class="item">
+            <div class="item-title">১. সকর্মক ক্রিয়া:</div>
+            <div class="item-desc">যে ক্রিয়ার কর্মপদ (Object) থাকে।</div>
+            <div class="example-box">
+                <strong>বাক্য:</strong> সাকিব <span class="hl">বই</span> পড়ছে। ("কী পড়ছে?" – বই)
+            </div>
+        </div>
+
+        <div class="item">
+            <div class="item-title">২. অকর্মক ক্রিয়া:</div>
+            <div class="item-desc">যে ক্রিয়ার কোনো কর্মপদ থাকে না।</div>
+            <div class="example-box">
+                <strong>বাক্য:</strong> খোকন মনে মনে <span class="hl">হাসছে</span>। (এখানে কোনো কর্ম নেই)
+            </div>
+        </div>
+
+        <div class="item">
+            <div class="item-title">৩. দ্বিকর্মক ক্রিয়া:</div>
+            <div class="item-desc">যে ক্রিয়ার দুটি কর্মপদ থাকে (মুখ্য ও গৌণ)।</div>
+            <div class="example-box">
+                <strong>বাক্য:</strong> বাবা <span class="hl">আমাকে</span> (গৌণ) একটি <span class="hl">কলম</span> (মুখ্য) দিলেন।
+            </div>
+        </div>
+
+        <div class="item">
+            <div class="item-title">৪. সমধাতুজ কর্ম / অকর্মক ক্রিয়ার সকর্মক রূপ:</div>
+            <div class="item-desc">ক্রিয়া ও কর্মপদ একই ধাতু থেকে উৎপন্ন হয়।</div>
+            <div class="example-box">
+                <strong>বাক্য:</strong> আর কত <span class="hl">ঘুম ঘুমাবে</span>? (ঘুম ও ঘুমাবে একই ধাতু)
+            </div>
+        </div>
+
+        <div class="sub-heading">গ. অন্যান্য বিশেষ প্রকারভেদ</div>
+
+        <div class="item">
+            <div class="item-title">১. প্রযোজক ক্রিয়া:</div>
+            <div class="item-desc">কর্তা নিজে না করে অন্যকে দিয়ে কাজটি করায়।</div>
+            <div class="example-box">
+                <strong>বাক্য:</strong> শিক্ষক ছাত্রদের <span class="hl">পড়াচ্ছেন</span>।
+            </div>
+        </div>
+
+        <div class="item">
+            <div class="item-title">২. যৌগিক ক্রিয়া:</div>
+            <div class="item-desc">একটি অসমাপিকা ও একটি সমাপিকা ক্রিয়া একত্রে যুক্ত হয়ে বিশেষ অর্থ তৈরি করে।</div>
+            <div class="example-box">
+                <strong>বাক্য:</strong> সাইরেন <span class="hl">বেজে উঠল</span>। (বেজে = অসমাপিকা, উঠল = সমাপিকা)
+            </div>
+        </div>
+
+        <div class="item">
+            <div class="item-title">৩. নামধাতুর ক্রিয়া:</div>
+            <div class="item-desc">বিশেষ্য, বিশেষণ বা অব্যয়ের সাথে 'আ' প্রত্যয় যুক্ত হয়ে গঠিত হয়।</div>
+            <div class="example-box">
+                <strong>বাক্য:</strong> বাঁশটি বাতাসে <span class="hl">বাঁকাচ্ছে</span> (বাঁকা + আ)।
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <p>সম্পূর্ণ প্রকারভেদ ও বাক্যভিত্তিক উদাহরণসহ উপস্থাপিত</p>
+    </footer>
+</div>
+
+</body>
+</html>
